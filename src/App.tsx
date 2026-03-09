@@ -177,7 +177,12 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 transition-colors duration-300 font-sans text-slate-900 dark:text-slate-100">
+    <div className={cn(
+      "min-h-screen transition-colors duration-300 font-sans text-slate-900 dark:text-slate-100",
+      state === 'quiz' 
+        ? "bg-rose-50 dark:bg-rose-950/30" 
+        : "bg-slate-50 dark:bg-slate-950"
+    )}>
       {/* Header / Nav */}
       <header className="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
